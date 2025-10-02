@@ -8,8 +8,17 @@
   </head>
   <body>
     <main>
-      <p id="time" aria-live="polite">Loading EST time...</p>
+      <h1>YouTube Caption Extractor</h1>
+      <form id="url-form">
+        <label for="youtubeUrl">YouTube video URL</label>
+        <input id="youtubeUrl" name="youtubeUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." required />
+        <button type="submit">Open Video</button>
+      </form>
+
+      <section id="results">
+        <p>Paste a YouTube link and click Open Video to go to YouTube.</p>
+      </section>
     </main>
-    <script src="app.js"></script>
+  <script src="captions.js"></script>
   </body>
 </html>
