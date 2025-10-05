@@ -1,0 +1,12 @@
+{
+  "name": "classic-snake",
+  "version": "1.0.0",
+  "description": "Classic Snake game - small web app",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve . -p 4000"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}

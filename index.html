@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Classic Snake</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Classic Snake</h1>
+      <div class="info">
+        <div>Score: <span id="score">0</span></div>
+        <div>High: <span id="high">0</span></div>
+        <div>Speed: <span id="speed">0</span></div>
+      </div>
+    </header>
+    <main>
+      <canvas id="game" width="400" height="400" tabindex="0"></canvas>
+    </main>
+    <footer>
+      <div class="controls">Use arrow keys or WASD to move. Press Space to pause.</div>
+      <div class="actions">
+        <button id="startBtn">Start</button>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </footer>
+  </div>
+  <!-- Game over modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h2>Game Over</h2>
+      <p>Your score: <span id="finalScore">0</span></p>
+      <div class="modal-actions">
+        <button id="newGameBtn" class="primary">Start New Game</button>
+        <button id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
